@@ -1,0 +1,12 @@
+{
+  "name": "webrtc-signaling-tiny",
+  "version": "1.0.0",
+  "description": "Tiny WebRTC signaling server for the ultra-tiny FPS demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.13.0"
+  }
+}

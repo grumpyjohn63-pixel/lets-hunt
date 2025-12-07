@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Mini-FPS starter</title>
+  <style>
+    body{margin:0;overflow:hidden;font-family:sans-serif;background:#000;color:#fff}
+    #hud{position:absolute;top:10px;left:10px}
+    #cross{position:absolute;top:50%;left:50%;width:4px;height:4px;background:red;transform:translate(-50%,-50%)}
+    #connect{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center}
+    button,input{font-size:14px;padding:6px;margin:4px}
+  </style>
+</head>
+<body>
+  <div id="connect">
+    <button onclick="start()">Start / Host</button>
+    <input id="joinCode" placeholder="Room name" />
+    <button onclick="join()">Join</button>
+  </div>
+
+  <div id="hud" style="display:none">
+    Health: <span id="hp">100</span> | Players: <span id="count">1</span>
+  </div>
+  <div id="cross"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
